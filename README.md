@@ -7,20 +7,20 @@
 ---
 
 ## 📌 Project Overview
-**Nexus Intelligence Pro** ek advanced AI-driven dashboard hai jo restaurant market data ko synthesize karta hai aur machine learning ka use karke **Aggregate Ratings** predict karta hai. 
+**Nexus Intelligence Pro** is an advanced AI-driven dashboard that synthesizes restaurant market data and leverages machine learning to predict **Aggregate Ratings**.
 
-Ye project sirf ek predictor nahi, balki ek complete **Market Intelligence Tool** hai jo business owners ko geographic clusters aur competitive pricing samajhne mein madad karta hai.
+This project is not just a predictor, but a complete **Market Intelligence Tool** that helps business owners understand geographic clusters and competitive pricing strategies.
 
 ### ✨ Key High-Performance Features:
-* **Neural Prediction Engine:** 94.27% Accuracy (R2 Score) ke saath future ratings forecast karta hai.
+* **Neural Prediction Engine:** Forecasts future ratings with **94.27% accuracy (R² Score)**.
 * **Hybrid UI System:** Real-time **Night Mode & Day Mode** switching capabilities.
-* **Geospatial Intelligence:** Interactive 3D Maps (Mapbox) for location-based density analysis.
+* **Geospatial Intelligence:** Interactive 3D maps (Mapbox) for location-based density analysis.
 * **Enterprise Architecture:** Optimized Python logic with separate Training and Dashboard modules.
 
 ---
 
 ## 🤖 Machine Learning Core
-Humne isme **Random Forest Regressor Ensemble** ka use kiya hai jo complex non-linear relationships ko handle karta hai.
+This project utilizes a **Random Forest Regressor Ensemble**, which effectively handles complex non-linear relationships in data.
 
 ### **Model Performance Metrics:**
 | Metric | Value |
@@ -54,27 +54,25 @@ Nexus-Analytics-Pro/
 ├── requirements.txt    # Production Dependencies
 ├── .gitignore          # Version Control Filters
 └── README.md           # Documentation
+
 🌐 Dashboard Features
-Dynamic Theme Toggle: Switch between Cyber-Dark and Enterprise-Light themes instantly.
 
-KPI Grid: Real-time calculation of Avg Cost, Ratings, and Market Engagement.
+Dynamic Theme Toggle: Instantly switch between Cyber-Dark and Enterprise-Light themes.
 
-Geospatial Engine: Heatmap visualization of restaurant clusters using Latitude/Longitude.
+KPI Grid: Real-time calculation of average cost, ratings, and market engagement.
 
-Neural Predictor Pro: Input custom parameters to get instant AI-generated ratings.
+Geospatial Engine: Heatmap visualization of restaurant clusters using latitude and longitude.
+
+Neural Predictor Pro: Input custom parameters to receive instant AI-generated ratings.
+
 
 ▶️ Setup & Execution
 1️⃣ Clone the Repository
-Bash
-git clone [https://github.com/YourUsername/Nexus-Analytics-Pro.git](https://github.com/YourUsername/Nexus-Analytics-Pro.git)
-cd Nexus-Analytics-Pro
+git clone https://github.com/Agi91/Restaurant-Analytics-Pro.git
 2️⃣ Install Dependencies
-Bash
 pip install -r requirements.txt
 3️⃣ Run the Dashboard
-Bash
 streamlit run app.py
-
 
 ---
 
