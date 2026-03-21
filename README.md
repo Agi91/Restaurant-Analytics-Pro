@@ -75,6 +75,7 @@ pip install -r requirements.txt
 streamlit run app.py
 
 ---
+```markdown
 # 👨‍💻 Author & Architect
 
 **Nexus Intelligence Pro** is designed and maintained by:
@@ -86,7 +87,7 @@ streamlit run app.py
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/Agi91)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umashankarsahu6691@gmail.com)
 
-**Project Repository:** 🔗 [https://github.com/Agi91/Restaurant-Analytics-Pro](https://github.com/Agi91/Restaurant-Analytics-Pro)
+**Project Repository:** 🔗 [Restaurant Analytics Pro](https://github.com/Agi91/Restaurant-Analytics-Pro)
 
 ---
 ⭐ Built with passion for Data Science & UI/UX Excellence.
