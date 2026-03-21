@@ -75,7 +75,6 @@ pip install -r requirements.txt
 streamlit run app.py
 
 ---
-
 # 👨‍💻 Author & Architect
 
 **Nexus Intelligence Pro** is designed and maintained by:
