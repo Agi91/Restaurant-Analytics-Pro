@@ -54,6 +54,7 @@ Nexus-Analytics-Pro/
 ├── requirements.txt    # Production Dependencies
 ├── .gitignore          # Version Control Filters
 └── README.md           # Documentation
+```
 
 🌐 Dashboard Features
 
@@ -66,16 +67,18 @@ Geospatial Engine: Heatmap visualization of restaurant clusters using latitude a
 Neural Predictor Pro: Input custom parameters to receive instant AI-generated ratings.
 
 
-▶️ Setup & Execution
-1️⃣ Clone the Repository
-git clone https://github.com/Agi91/Restaurant-Analytics-Pro.git
-2️⃣ Install Dependencies
-pip install -r requirements.txt
-3️⃣ Run the Dashboard
-streamlit run app.py
+▶️ Setup & Execution  
+1️⃣ Clone the Repository  
+git clone https://github.com/Agi91/Restaurant-Analytics-Pro.git  
 
----
-```markdown
+2️⃣ Install Dependencies  
+pip install -r requirements.txt  
+
+3️⃣ Run the Dashboard  
+streamlit run app.py  
+
+
+
 # 👨‍💻 Author & Architect
 
 **Nexus Intelligence Pro** is designed and maintained by:
@@ -89,5 +92,4 @@ streamlit run app.py
 
 **Project Repository:** 🔗 [Restaurant Analytics Pro](https://github.com/Agi91/Restaurant-Analytics-Pro)
 
----
 ⭐ Built with passion for Data Science & UI/UX Excellence.
